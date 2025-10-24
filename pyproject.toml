@@ -1,0 +1,19 @@
+[project]
+name = "telegram-lighter-bot"
+version = "0.1.0"
+description = "Telegram bot that trades via the Lighter API using RSI crossover signals"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=20.8,<21",
+    "httpx>=0.25",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.1.6",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

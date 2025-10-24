@@ -1,0 +1,11 @@
+[settings]
+telegram_token = "123456:bot-token"
+lighter_api_key = "lighter-api-key"
+lighter_base_url = "https://api.lighter.com"
+poll_interval_seconds = 300
+notification_ttl_seconds = 1800
+leverage = 10
+tokens = [
+  { symbol = "BTCUSDT" },
+  { symbol = "ETHUSDT" }
+]
